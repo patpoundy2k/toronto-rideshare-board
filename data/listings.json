@@ -1,95 +1,140 @@
 {
- "generatedAt": "2026-11-30T19:04:45.680757-05:00",
+ "generatedAt": "2026-12-02T04:00:09.944252-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
   "pulled": 40,
-  "kept": 28,
-  "hidden": 12,
+  "kept": 27,
+  "hidden": 13,
   "hiddenTopAd": 2,
-  "hiddenBlockedCity": 7,
-  "hiddenExpired": 3,
+  "hiddenBlockedCity": 6,
+  "hiddenExpired": 5,
   "byRoute": {
-   "montreal": 3,
+   "montreal": 5,
    "ottawa": 2,
-   "other": 23
+   "other": 20
   },
-  "withDeparture": 6,
-  "withPhone": 11
+  "withDeparture": 7,
+  "withPhone": 7
  },
  "weather": [
   {
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": 3.0,
+   "temp": 1.7,
    "code": 2,
    "label": "Partly cloudy",
    "emoji": "⛅",
-   "wind": 9.0,
-   "hi": 7.6,
-   "lo": 0.8
+   "wind": 6.8,
+   "hi": 7.4,
+   "lo": 1.1
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": 1.3,
+   "temp": 0.1,
    "code": 0,
    "label": "Clear sky",
    "emoji": "☀️",
-   "wind": 11.5,
-   "hi": 8.3,
-   "lo": -0.1
+   "wind": 7.6,
+   "hi": 5.6,
+   "lo": -0.2
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": 0.1,
-   "code": 0,
-   "label": "Clear sky",
-   "emoji": "☀️",
-   "wind": 13.0,
-   "hi": 6.5,
-   "lo": -0.2
+   "temp": -4.7,
+   "code": 2,
+   "label": "Partly cloudy",
+   "emoji": "⛅",
+   "wind": 5.4,
+   "hi": 0.4,
+   "lo": -5.3
   },
   {
    "name": "Montréal",
    "lat": 45.5019,
    "lon": -73.5674,
-   "temp": 0.6,
-   "code": 0,
-   "label": "Clear sky",
-   "emoji": "☀️",
-   "wind": 21.3,
-   "hi": 8.0,
-   "lo": -0.4
+   "temp": -3.6,
+   "code": 1,
+   "label": "Mainly clear",
+   "emoji": "🌤️",
+   "wind": 5.7,
+   "hi": 0.9,
+   "lo": -4.8
   }
  ],
  "listings": [
   {
-   "id": "1746762974",
-   "title": "Scarborough to Montreal — Sun Dec 6, 8 AM — 2 seats $40",
-   "description": "Driving from Scarborough, Toronto to Montreal, QC on Sunday, December 6, 2026. Departing at 8:00 AM. One-way trip. 2 seats available at $40 per seat. Please message me through Kijiji if you would ...",
-   "price": "$40",
-   "address": "Scarborough, ON M1B 2L3",
-   "lat": 43.79465,
-   "lng": -79.23719,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/scarborough-to-montreal-sun-dec-6-8-am-2-seats-40/1746762974",
-   "posted": "Nov 27, 4:47 PM",
-   "postedIso": "2026-11-27T21:47:56.000Z",
+   "id": "1746948430",
+   "title": "Toronto to Montreal Rideshare Friday at 3 Pm",
+   "description": "Guaranty, Ride share, Rideshare Toronto to Montreal Friday 04 December 2026 at 3.00 PM Comfortable ride On time, good service ,20 year experience pick up at Indigo Yorkdale Mall , drop off At metro ...",
+   "price": "$60",
+   "address": "North York, ON M2N",
+   "lat": 43.77012,
+   "lng": -79.40849,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-montreal-rideshare-friday-at-3-pm/1746948430",
+   "posted": "Dec 1, 9:13 PM",
+   "postedIso": "2026-12-02T02:13:56.000Z",
    "route": "montreal",
-   "departure": "Sun · 8 AM, 8:00 AM",
+   "departure": "Fri · 3 PM, 3:00 PM",
    "departureParts": {
-    "days": "Sun",
+    "days": "Fri",
     "times": [
-     "8 AM",
-     "8:00 AM"
+     "3 PM",
+     "3:00 PM"
     ]
    },
    "phone": null,
    "phoneTel": null,
    "spot": 1
+  },
+  {
+   "id": "1746936225",
+   "title": "TORONTO to MONTREAL RIDESHARE EVERYDAY!!!",
+   "description": "TORONTO to MONTREAL RIDESHARE — ONLY $60/PERSON! Looking for a comfortable, affordable, and convenient ride between Montreal and Toronto? Vehicle Details: * Make & Model: 2027 Chrysler Pacifica S * ...",
+   "price": "$60",
+   "address": "Dufferin Street, North York, ON",
+   "lat": 43.72594,
+   "lng": -79.45089,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-montreal-rideshare-everyday/1746936225",
+   "posted": "Dec 1, 3:34 PM",
+   "postedIso": "2026-12-01T20:34:58.000Z",
+   "route": "montreal",
+   "departure": "Daily",
+   "departureParts": {
+    "days": "Daily",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 2
+  },
+  {
+   "id": "1746762974",
+   "title": "Scarborough to Montreal — Fri Dec 4, 4 PM — 2 seats $45",
+   "description": "Driving from Scarborough, Toronto to Montreal, QC on Friday, December 4, 2026. Departing at 4:00 PM. One-way trip. 2 seats available at $45 per seat. Car: grey 2026 Hyundai Elantra Hybrid. Please ...",
+   "price": "$45",
+   "address": "Scarborough, ON M1B 2L3",
+   "lat": 43.79465,
+   "lng": -79.23719,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/scarborough-to-montreal-fri-dec-4-4-pm-2-seats-45/1746762974",
+   "posted": "Nov 27, 4:47 PM",
+   "postedIso": "2026-11-27T21:47:56.000Z",
+   "route": "montreal",
+   "departure": "Fri · 4 PM, 4:00 PM",
+   "departureParts": {
+    "days": "Fri",
+    "times": [
+     "4 PM",
+     "4:00 PM"
+    ]
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 3
   },
   {
    "id": "1746717416",
@@ -110,7 +155,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 2
+   "spot": 4
   },
   {
    "id": "1746671602",
@@ -131,7 +176,7 @@
    },
    "phone": "(514) 803-0018",
    "phoneTel": "+15148030018",
-   "spot": 3
+   "spot": 5
   },
   {
    "id": "1746884530",
@@ -156,7 +201,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 4
+   "spot": 6
   },
   {
    "id": "1746858258",
@@ -177,7 +222,70 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 5
+   "spot": 7
+  },
+  {
+   "id": "1746927256",
+   "title": "Rideshare scarborough to downtown",
+   "description": "Looking ride scarborough to downtown Pick and drop Mon-thurs Serious inquiries only",
+   "price": "See ad",
+   "address": "Toronto, ON M5V 1K1",
+   "lat": 43.6454,
+   "lng": -79.39424,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rideshare-scarborough-to-downtown/1746927256",
+   "posted": "Dec 1, 12:09 PM",
+   "postedIso": "2026-12-01T17:09:48.000Z",
+   "route": "other",
+   "departure": "Mon–Thu",
+   "departureParts": {
+    "days": "Mon–Thu",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 8
+  },
+  {
+   "id": "1746922748",
+   "title": "Niagara Falls and Other Trips in Ontario and Quebec.",
+   "description": "Travel in Comfort with a Private Driver — Just for you! No Ride Sharing - No Waiting - No Hassle. ✔️ Brand new 5-seater SUV (spotless, smoke & pet free) ✔️ 20+ years of safe driving experience ✔️ ...",
+   "price": "See ad",
+   "address": "Scarborough, ON M1P 4P5",
+   "lat": 43.77658,
+   "lng": -79.2571,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/niagara-falls-and-other-trips-in-ontario-and-quebec/1746922748",
+   "posted": "Dec 1, 10:33 AM",
+   "postedIso": "2026-12-01T15:33:31.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 9
+  },
+  {
+   "id": "1746907774",
+   "title": "PRIVATE AIRPORT TRANSPORTATION & MEDICAL APPOINTMENT RIDES",
+   "description": "**Affordable Rates | Clean, Comfortable Vehicle | Advance Bookings Welcome** Need a reliable, comfortable and affordable ride? Book your private transportation service for airport travel, hospital ...",
+   "price": "See ad",
+   "address": "Scarborough, ON M1C",
+   "lat": 43.78454,
+   "lng": -79.1605,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/private-airport-transportation-medical-appointment-rides/1746907774",
+   "posted": "Nov 30, 11:20 PM",
+   "postedIso": "2026-12-01T04:20:42.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 10
   },
   {
    "id": "1746896810",
@@ -198,7 +306,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 6
+   "spot": 11
   },
   {
    "id": "1746887791",
@@ -219,28 +327,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 7
-  },
-  {
-   "id": "1746876753",
-   "title": "Niagara Falls and Other Trips in Ontario and Quebec.",
-   "description": "Travel in Comfort with a Private Driver — Just for you! No Ride Sharing - No Waiting - No Hassle. ✔️ Brand new 5-seater SUV (spotless, smoke & pet free) ✔️ 20+ years of safe driving experience ✔️ ...",
-   "price": "See ad",
-   "address": "Scarborough, ON M1P 4P5",
-   "lat": 43.77658,
-   "lng": -79.2571,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/niagara-falls-and-other-trips-in-ontario-and-quebec/1746876753",
-   "posted": "Nov 30, 9:54 AM",
-   "postedIso": "2026-11-30T14:54:35.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 8
+   "spot": 12
   },
   {
    "id": "1746865598",
@@ -261,7 +348,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 9
+   "spot": 13
   },
   {
    "id": "1746865560",
@@ -282,7 +369,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 10
+   "spot": 14
   },
   {
    "id": "1746865507",
@@ -303,7 +390,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 11
+   "spot": 15
   },
   {
    "id": "1746864778",
@@ -324,7 +411,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 12
+   "spot": 16
   },
   {
    "id": "1746858418",
@@ -345,7 +432,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 13
+   "spot": 17
   },
   {
    "id": "1746858186",
@@ -366,30 +453,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 14
-  },
-  {
-   "id": "1746858106",
-   "title": "Going Kirikland to Toronto Pearson Airport. Mon Nov 30, 8pm",
-   "description": "Plz contact me 4169388454",
-   "price": "$99",
-   "address": "Toronto St, Toronto, ON M5C",
-   "lat": 43.65013,
-   "lng": -79.37616,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/going-kirikland-to-toronto-pearson-airport-mon-nov-30-8pm/1746858106",
-   "posted": "Nov 29, 6:08 PM",
-   "postedIso": "2026-11-29T23:08:50.000Z",
-   "route": "other",
-   "departure": "Mon · 8 PM",
-   "departureParts": {
-    "days": "Mon",
-    "times": [
-     "8 PM"
-    ]
-   },
-   "phone": "(416) 938-8454",
-   "phoneTel": "+14169388454",
-   "spot": 15
+   "spot": 18
   },
   {
    "id": "1746836779",
@@ -410,7 +474,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 16
+   "spot": 19
   },
   {
    "id": "1746829703",
@@ -431,30 +495,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 17
-  },
-  {
-   "id": "1746765834",
-   "title": "Rideshare to Sudbury - SSM - Toronto on Dec 1",
-   "description": "Departs at 5 am on Dec 1 , Tuesday at Yorkdale Mall to Sault ste marrie stops along the highway",
-   "price": "$100",
-   "address": "Yorkdale, North York, ON, M2R 2C1",
-   "lat": 43.77123,
-   "lng": -79.44894,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rideshare-to-sudbury-ssm-toronto-on-dec-1/1746765834",
-   "posted": "Nov 27, 6:10 PM",
-   "postedIso": "2026-11-27T23:10:30.000Z",
-   "route": "other",
-   "departure": "Tue · 5 AM",
-   "departureParts": {
-    "days": "Tue",
-    "times": [
-     "5 AM"
-    ]
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 18
+   "spot": 20
   },
   {
    "id": "1746749653",
@@ -475,7 +516,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 19
+   "spot": 21
   },
   {
    "id": "1746694934",
@@ -496,7 +537,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 20
+   "spot": 22
   },
   {
    "id": "1746686453",
@@ -517,7 +558,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 21
+   "spot": 23
   },
   {
    "id": "1746669710",
@@ -538,7 +579,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 22
+   "spot": 24
   },
   {
    "id": "1744209068",
@@ -559,7 +600,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 23
+   "spot": 25
   },
   {
    "id": "1738392154",
@@ -580,70 +621,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 24
-  },
-  {
-   "id": "1737966759",
-   "title": "Rides available at reasonable prices",
-   "description": "Rides available at reasonable prices Feel free to text to get the quote: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "East York, ON M4H",
-   "lat": 43.70537,
-   "lng": -79.34937,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rides-available-at-reasonable-prices/1737966759",
-   "posted": "May 21, 7:53 PM",
-   "postedIso": "2026-05-21T23:53:49.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 25
-  },
-  {
-   "id": "1737920311",
-   "title": "From GTA to Toronto Pearson International Airport",
-   "description": "From anywhere GTA to Toronto Pearson International Airport rides are available. Call/Text/WhatsApp: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1W",
-   "lat": 43.79953,
-   "lng": -79.31839,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/from-gta-to-toronto-pearson-international-airport/1737920311",
-   "posted": "May 21, 12:24 AM",
-   "postedIso": "2026-05-21T04:24:33.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
    "spot": 26
-  },
-  {
-   "id": "1737895652",
-   "title": "New SUV that has an ample trunk space",
-   "description": "New SUV that has ample trunk space available for all your transportation need. Contact: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1T",
-   "lat": 43.78164,
-   "lng": -79.3043,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/new-suv-that-has-an-ample-trunk-space/1737895652",
-   "posted": "May 20, 1:55 PM",
-   "postedIso": "2026-05-20T17:55:29.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 27
   },
   {
    "id": "1737895641",
@@ -664,7 +642,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 28
+   "spot": 27
   }
  ]
 }
