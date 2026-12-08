@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-12-06T14:16:04.761289-05:00",
+ "generatedAt": "2026-12-07T19:30:57.731508-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
   "pulled": 40,
-  "kept": 25,
-  "hidden": 15,
+  "kept": 26,
+  "hidden": 14,
   "hiddenTopAd": 3,
   "hiddenBlockedCity": 10,
-  "hiddenExpired": 2,
+  "hiddenExpired": 1,
   "byRoute": {
    "montreal": 2,
-   "ottawa": 2,
-   "other": 21
+   "ottawa": 1,
+   "other": 23
   },
-  "withDeparture": 5,
-  "withPhone": 20
+  "withDeparture": 4,
+  "withPhone": 21
  },
  "weather": [
   {
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": 6.5,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 16.7,
-   "hi": 10.5,
-   "lo": 4.1
+   "temp": 1.6,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 16.9,
+   "hi": 12.4,
+   "lo": 1.0
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": 6.6,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 16.8,
-   "hi": 7.4,
-   "lo": -1.0
+   "temp": 1.0,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 19.8,
+   "hi": 11.1,
+   "lo": 0.8
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": 2.0,
+   "temp": 0.1,
    "code": 3,
    "label": "Overcast",
    "emoji": "☁️",
-   "wind": 15.5,
-   "hi": 4.0,
-   "lo": -3.0
+   "wind": 18.4,
+   "hi": 10.0,
+   "lo": -0.3
   },
   {
    "name": "Montréal",
    "lat": 45.5019,
    "lon": -73.5674,
-   "temp": 2.7,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 10.7,
-   "hi": 3.0,
-   "lo": -3.6
+   "temp": 0.6,
+   "code": 2,
+   "label": "Partly cloudy",
+   "emoji": "⛅",
+   "wind": 29.1,
+   "hi": 9.7,
+   "lo": -0.4
   }
  ],
  "listings": [
@@ -112,29 +112,6 @@
    "spot": 2
   },
   {
-   "id": "1747133950",
-   "title": "TORONTO TO OTTAWA TODAY: 6:45AM [647-545-6059]",
-   "description": "Hi, I am offering a ride Service: Toronto to Ottawa, leaving at 6:45AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 6:45AM SCARBOROUGH TOWN CENTER:(In front Of ...",
-   "price": "$30",
-   "address": "Toronto, ON M9M",
-   "lat": 43.72,
-   "lng": -79.53,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-ottawa-today:-6:45am-647-545-6059/1747133950",
-   "posted": "Dec 6, 5:33 AM",
-   "postedIso": "2026-12-06T10:33:01.000Z",
-   "route": "ottawa",
-   "departure": "6:45 AM",
-   "departureParts": {
-    "days": null,
-    "times": [
-     "6:45 AM"
-    ]
-   },
-   "phone": "(647) 545-6059",
-   "phoneTel": "+16475456059",
-   "spot": 3
-  },
-  {
    "id": "1747122215",
    "title": "TORONTO TO OTTAWA EVERY DAY: 6:45AM [647-545-6059]",
    "description": "Hello, I am offering a ride Service: Toronto to Ottawa, leaving at 6:45AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 6:45AM SCARBOROUGH TOWN CENTER:(In front ...",
@@ -155,7 +132,49 @@
    },
    "phone": "(647) 545-6059",
    "phoneTel": "+16475456059",
+   "spot": 3
+  },
+  {
+   "id": "1747191191",
+   "title": "TripRama Canada | Find a Ride or Offer a Seat",
+   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you�re ...",
+   "price": "See ad",
+   "address": "Toronto, ON M5V 2A5",
+   "lat": 43.65,
+   "lng": -79.39,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747191191",
+   "posted": "Dec 7, 12:57 PM",
+   "postedIso": "2026-12-07T17:57:28.000Z",
+   "route": "other",
+   "departure": "Weekends",
+   "departureParts": {
+    "days": "Weekends",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
    "spot": 4
+  },
+  {
+   "id": "1747178681",
+   "title": "AIRPORT PICK UP DROP OFF ERRANDS AVAILABLE 647-761-0675",
+   "description": "AIRPORT PICK UP DROP OFF ERRANDS AVAILABLE 647-761-0675",
+   "price": "$2",
+   "address": "East York, ON M4B 3L2",
+   "lat": 43.71,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/airport-pick-up-drop-off-errands-available-647-761-0675/1747178681",
+   "posted": "Dec 7, 8:08 AM",
+   "postedIso": "2026-12-07T13:08:01.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(647) 761-0675",
+   "phoneTel": "+16477610675",
+   "spot": 5
   },
   {
    "id": "1747142027",
@@ -176,7 +195,7 @@
    },
    "phone": "(437) 230-6672",
    "phoneTel": "+14372306672",
-   "spot": 5
+   "spot": 6
   },
   {
    "id": "1747139555",
@@ -197,7 +216,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 6
+   "spot": 7
   },
   {
    "id": "1747135529",
@@ -218,27 +237,6 @@
      "8:00 PM",
      "7:00 AM"
     ]
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 7
-  },
-  {
-   "id": "1747128461",
-   "title": "TripRama Canada | Find a Ride or Offer a Seat",
-   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination.Enter where you’re ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5V 2A5",
-   "lat": 43.65,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747128461",
-   "posted": "Dec 5, 11:04 PM",
-   "postedIso": "2026-12-06T04:04:01.000Z",
-   "route": "other",
-   "departure": "Weekends",
-   "departureParts": {
-    "days": "Weekends",
-    "times": []
    },
    "phone": null,
    "phoneTel": null,
@@ -600,6 +598,27 @@
    "phone": "(647) 991-5466",
    "phoneTel": "+16479915466",
    "spot": 25
+  },
+  {
+   "id": "1744611126",
+   "title": "WEDDING LIMO -NIGHT-OUT LIMOUSINE SUV PARTY BUS HUMMER",
+   "description": "~☎️ 4️⃣1️⃣6️⃣-5️⃣5️⃣9️⃣-4️⃣1️⃣1️⃣0️⃣ ✅ TEXT DATE LOCATION PICK UP CITY & DROP OFF CITY AND HOW MANY PASSENGER and OCCASION… at ☎️ 416-559-4110 ~~~ Toronto's Ultimate Limo & limousine Rentals: ...",
+   "price": "See ad",
+   "address": "Scarborough, ON, M2N",
+   "lat": 43.77,
+   "lng": -79.4,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/wedding-limo-night-out-limousine-suv-party-bus-hummer/1744611126",
+   "posted": "Oct 9, 6:46 PM",
+   "postedIso": "2026-10-09T22:46:37.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(416) 559-4110",
+   "phoneTel": "+14165594110",
+   "spot": 26
   }
  ]
 }
