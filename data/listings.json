@@ -1,57 +1,57 @@
 {
- "generatedAt": "2026-12-08T17:23:54.135143-05:00",
+ "generatedAt": "2026-12-09T20:30:08.879491-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
   "pulled": 42,
-  "kept": 29,
-  "hidden": 13,
-  "hiddenTopAd": 2,
-  "hiddenBlockedCity": 11,
-  "hiddenExpired": 0,
+  "kept": 20,
+  "hidden": 22,
+  "hiddenTopAd": 3,
+  "hiddenBlockedCity": 17,
+  "hiddenExpired": 2,
   "byRoute": {
-   "montreal": 1,
-   "ottawa": 4,
-   "other": 24
+   "montreal": 5,
+   "ottawa": 3,
+   "other": 12
   },
   "withDeparture": 7,
-  "withPhone": 22
+  "withPhone": 10
  },
  "weather": [
   {
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": 4.1,
+   "temp": 3.0,
    "code": 2,
    "label": "Partly cloudy",
    "emoji": "⛅",
-   "wind": 14.8,
-   "hi": 6.2,
-   "lo": 0.1
+   "wind": 9.4,
+   "hi": 7.2,
+   "lo": 0.6
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": 3.3,
-   "code": 1,
-   "label": "Mainly clear",
-   "emoji": "🌤️",
-   "wind": 12.4,
-   "hi": 5.7,
-   "lo": 0.0
+   "temp": 0.6,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 1.6,
+   "hi": 5.4,
+   "lo": 0.4
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": 0.1,
+   "temp": -0.9,
    "code": 0,
    "label": "Clear sky",
    "emoji": "☀️",
-   "wind": 2.9,
-   "hi": 2.0,
-   "lo": -2.5
+   "wind": 3.3,
+   "hi": 2.8,
+   "lo": -2.1
   },
   {
    "name": "Montréal",
@@ -61,34 +61,141 @@
    "code": 0,
    "label": "Clear sky",
    "emoji": "☀️",
-   "wind": 5.6,
-   "hi": 1.8,
-   "lo": -2.0
+   "wind": 7.4,
+   "hi": 2.4,
+   "lo": -1.0
   }
  ],
  "listings": [
   {
-   "id": "1747215779",
-   "title": "Toronto to Montreal Rideshare $55",
-   "description": "OFFERING TORONTO TO MONTREAL RIDESHARE DATE: Tuesday December 8, 2026 TIME: 2pm PICKUP LOCATION: Scarborough Town Centre. Leaving from Warden station so I can pick up there or Scarborough Go if it’s ...",
-   "price": "$55",
-   "address": "Scarborough City Centre, Scarborough, ON, M1P4P5",
-   "lat": 43.78,
-   "lng": -79.26,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-montreal-rideshare-55/1747215779",
-   "posted": "Dec 8, 1:27 AM",
-   "postedIso": "2026-12-08T06:27:00.000Z",
+   "id": "1747294475",
+   "title": "EXPRESS-Every day Ride shares Montréal to Toronto",
+   "description": "HASSLE FREE <>ONLY CALL PLEASE”. —)- NOT TEXTING -) ONLY PHONE CALLS -)☎️(-514-803-0018-)☎️-)- 647-534-1598 -))-NOT TEXTING -(( RIDESHARES -) FROM - MONTRÉAL TO TORONTO at.MORNING ”-)-starting ...",
+   "price": "See ad",
+   "address": "Front St E, Toronto, ON M5E 1B2",
+   "lat": 43.64693,
+   "lng": -79.37685,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/express-every-day-ride-shares-montreal-to-toronto/1747294475",
+   "posted": "Dec 9, 6:35 PM",
+   "postedIso": "2026-12-09T23:35:28.000Z",
    "route": "montreal",
-   "departure": "Tue · 2 PM",
+   "departure": "Daily",
    "departureParts": {
-    "days": "Tue",
+    "days": "Daily",
+    "times": []
+   },
+   "phone": "(514) 803-0018",
+   "phoneTel": "+15148030018",
+   "spot": 1
+  },
+  {
+   "id": "1747277867",
+   "title": "“BEST RIDE EVER, TORONTO TO MONTREAL, FRI DEC 11, 7.30am”",
+   "description": "HI GUYS! Only 50$ TORONTO TO MONTREAL FRIDAY DEC 11 at 7.30am SHARP CONTACT FRANK : 514 290 8030 or 647 885 5088 EXCELLENT MINIVAN TOYOTA SIENNA, NEVER CROWDED!! Pickup place: Parking lot of Loblaws ...",
+   "price": "$50",
+   "address": "York, ON M6E 2V2",
+   "lat": 43.68,
+   "lng": -79.44,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/best-ride-ever-toronto-to-montreal-fri-dec-11-7-30am/1747277867",
+   "posted": "Dec 9, 11:56 AM",
+   "postedIso": "2026-12-09T16:56:28.000Z",
+   "route": "montreal",
+   "departure": "Fri · 7:30 AM",
+   "departureParts": {
+    "days": "Fri",
     "times": [
-     "2 PM"
+     "7:30 AM"
     ]
+   },
+   "phone": "(514) 290-8030",
+   "phoneTel": "+15142908030",
+   "spot": 2
+  },
+  {
+   "id": "1747250173",
+   "title": "“TORONTO TO MONTREAL, FRI DEC 11, 7.30am”, GUARANTEED",
+   "description": "HI GUYS! Only 50$ TORONTO TO MONTREAL FRIDAY DEC 11 at 7.30am SHARP CONTACT FRANK : 514 290 8030 or 647 885 5088 EXCELLENT MINIVAN TOYOTA SIENNA, NEVER CROWDED!! Pickup place: Parking lot of Loblaws ...",
+   "price": "$50",
+   "address": "York, ON M6E 2V2",
+   "lat": 43.68,
+   "lng": -79.44,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-montreal-fri-dec-11-7-30am-guaranteed/1747250173",
+   "posted": "Dec 8, 6:07 PM",
+   "postedIso": "2026-12-08T23:07:53.000Z",
+   "route": "montreal",
+   "departure": "Fri · 7:30 AM",
+   "departureParts": {
+    "days": "Fri",
+    "times": [
+     "7:30 AM"
+    ]
+   },
+   "phone": "(514) 290-8030",
+   "phoneTel": "+15142908030",
+   "spot": 3
+  },
+  {
+   "id": "1744419179",
+   "title": "Toronto ⇄ Montréal Courier | Trips Weekly | The 401 Run",
+   "description": "Need something moved between Toronto and Montréal? The 401 Run makes weekly trips, so there's always a run coming up. What I move: • Marketplace pickups: furniture, electronics, collectibles • ...",
+   "price": "See ad",
+   "address": "Toronto, ON, M1E 3R2",
+   "lat": 43.76,
+   "lng": -79.18,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-montreal-courier-trips-weekly-the-401-run/1744419179",
+   "posted": "Oct 5, 2:42 PM",
+   "postedIso": "2026-10-05T18:42:21.000Z",
+   "route": "montreal",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 1
+   "spot": 4
+  },
+  {
+   "id": "1744147745",
+   "title": "Toronto ⇄ Montréal Courier | Multiple Trips Weekly | The 401 Run",
+   "description": "What we move: • Marketplace pickups: furniture, electronics, collectibles • Business deliveries: inventory, parts, equipment, documents • Personal items: boxes, luggage, student moves, sports gear • ...",
+   "price": "$50",
+   "address": "Toronto, ON, M1E 3R2",
+   "lat": 43.76,
+   "lng": -79.18,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-montreal-courier-multiple-trips-weekly-the-401-run/1744147745",
+   "posted": "Sep 29, 5:13 PM",
+   "postedIso": "2026-09-29T21:13:47.000Z",
+   "route": "montreal",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 5
+  },
+  {
+   "id": "1747266651",
+   "title": "Toronto Pearson Airport or Union Station to Kingston or Ottawa",
+   "description": "Minimum 3 seats or full car charges Plz contact 4169388454",
+   "price": "$69",
+   "address": "Toronto St, Toronto, ON M5C",
+   "lat": 43.65,
+   "lng": -79.38,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-pearson-airport-or-union-station-to-kingston-or-ottawa/1747266651",
+   "posted": "Dec 9, 6:20 AM",
+   "postedIso": "2026-12-09T11:20:12.000Z",
+   "route": "ottawa",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(416) 938-8454",
+   "phoneTel": "+14169388454",
+   "spot": 6
   },
   {
    "id": "1747245927",
@@ -111,7 +218,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 2
+   "spot": 7
   },
   {
    "id": "1747240230",
@@ -136,53 +243,133 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 3
+   "spot": 8
   },
   {
-   "id": "1747218088",
-   "title": "TORONTO TO OTTAWA TODAY: 7:00AM [647-545-6059]",
-   "description": "Hi, I am offering a ride Service: Toronto to Ottawa, leaving at 7:00AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 7:00AM SCARBOROUGH TOWN CENTER:(In front Of ...",
-   "price": "$30",
-   "address": "Toronto, ON M9M",
-   "lat": 43.72,
-   "lng": -79.53,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-ottawa-today:-7:00am-647-545-6059/1747218088",
-   "posted": "Dec 8, 5:10 AM",
-   "postedIso": "2026-12-08T10:10:05.000Z",
-   "route": "ottawa",
-   "departure": "7:00 AM",
-   "departureParts": {
-    "days": null,
-    "times": [
-     "7:00 AM"
-    ]
-   },
-   "phone": "(647) 545-6059",
-   "phoneTel": "+16475456059",
-   "spot": 4
-  },
-  {
-   "id": "1747208961",
-   "title": "TORONTO TO OTTAWA EVERY DAY: 6:45AM [647-545-6059]",
-   "description": "Hello, I am offering a ride Service: Toronto to Ottawa, leaving at 6:45AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 6:45AM SCARBOROUGH TOWN CENTER:(In front ...",
-   "price": "$30",
-   "address": "Toronto, ON M9M",
-   "lat": 43.72,
-   "lng": -79.53,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-ottawa-every-day:-6:45am-647-545-6059/1747208961",
-   "posted": "Dec 7, 8:06 PM",
-   "postedIso": "2026-12-08T01:06:43.000Z",
-   "route": "ottawa",
-   "departure": "Daily · 6:45 AM",
+   "id": "1747295317",
+   "title": "daily rides private round trip",
+   "description": "Hamilton / Airports ⇄ Sudbury Private Rides Routes: Hamilton / Airports to Sudbury & Sudbury to GTA / Hamilton / Airports Vehicle: Toyota Highlander SUV Options: Private rides or up to 5 seats ...",
+   "price": "See ad",
+   "address": "St Patrick St, Toronto, M5T 3K8",
+   "lat": 43.65,
+   "lng": -79.39,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/daily-rides-private-round-trip/1747295317",
+   "posted": "Dec 9, 7:01 PM",
+   "postedIso": "2026-12-10T00:01:26.000Z",
+   "route": "other",
+   "departure": "Daily",
    "departureParts": {
     "days": "Daily",
-    "times": [
-     "6:45 AM"
-    ]
+    "times": []
    },
-   "phone": "(647) 545-6059",
-   "phoneTel": "+16475456059",
-   "spot": 5
+   "phone": null,
+   "phoneTel": null,
+   "spot": 9
+  },
+  {
+   "id": "1747292303",
+   "title": "TripRama Canada | Find a Ride or Offer a Seat",
+   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you’re ...",
+   "price": "See ad",
+   "address": "Toronto, ON M5V 2A5",
+   "lat": 43.65,
+   "lng": -79.39,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747292303",
+   "posted": "Dec 9, 5:31 PM",
+   "postedIso": "2026-12-09T22:31:10.000Z",
+   "route": "other",
+   "departure": "Weekends",
+   "departureParts": {
+    "days": "Weekends",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 10
+  },
+  {
+   "id": "1747281834",
+   "title": "MOVING RIDESHARE FURNITURE PICK UP ERRANDS 647-761-0675",
+   "description": "MOVING RIDESHARE FURNITURE PICK UP ERRANDS 647-761-0675",
+   "price": "$2",
+   "address": "East York, ON M4B 3L2",
+   "lat": 43.71,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/moving-rideshare-furniture-pick-up-errands-647-761-0675/1747281834",
+   "posted": "Dec 9, 1:22 PM",
+   "postedIso": "2026-12-09T18:22:43.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(647) 761-0675",
+   "phoneTel": "+16477610675",
+   "spot": 11
+  },
+  {
+   "id": "1747267208",
+   "title": "GTA Pearson YYZ Toronto to Peterborough, Lindsay or Oshaw",
+   "description": "Minimum 3 seats or full car charges Plz contact 4169388454",
+   "price": "$39",
+   "address": "Toronto St, Toronto, ON M5C",
+   "lat": 43.65,
+   "lng": -79.38,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/gta-pearson-yyz-toronto-to-peterborough-lindsay-or-oshaw/1747267208",
+   "posted": "Dec 9, 6:49 AM",
+   "postedIso": "2026-12-09T11:49:33.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(416) 938-8454",
+   "phoneTel": "+14169388454",
+   "spot": 12
+  },
+  {
+   "id": "1747266607",
+   "title": "Pearson Airport or GTA to Sudbury or Timmins",
+   "description": "Minimum 3 seats or full car charges Plz contact 4169388454",
+   "price": "$110",
+   "address": "Toronto St, Toronto, ON M5C",
+   "lat": 43.65,
+   "lng": -79.38,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/pearson-airport-or-gta-to-sudbury-or-timmins/1747266607",
+   "posted": "Dec 9, 6:16 AM",
+   "postedIso": "2026-12-09T11:16:58.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(416) 938-8454",
+   "phoneTel": "+14169388454",
+   "spot": 13
+  },
+  {
+   "id": "1747259118",
+   "title": "PRIVATE AIRPORT RIDES | SCARBOROUGH TO YYZ",
+   "description": "Get picked up from your location in Scarborough and dropped off directly at Toronto Pearson International Airport. No additional passengers. No multiple stops. No unnecessary detours. Just private, ...",
+   "price": "See ad",
+   "address": "Scarborough, ON M1L",
+   "lat": 43.71,
+   "lng": -79.28,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/private-airport-rides-scarborough-to-yyz/1747259118",
+   "posted": "Dec 8, 10:43 PM",
+   "postedIso": "2026-12-09T03:43:29.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 14
   },
   {
    "id": "1747221958",
@@ -203,28 +390,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 6
-  },
-  {
-   "id": "1747209701",
-   "title": "TripRama Canada | Find a Ride or Offer a Seat",
-   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you�re ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5V 2A5",
-   "lat": 43.65,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747209701",
-   "posted": "Dec 7, 8:30 PM",
-   "postedIso": "2026-12-08T01:30:49.000Z",
-   "route": "other",
-   "departure": "Weekends",
-   "departureParts": {
-    "days": "Weekends",
-    "times": []
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 7
+   "spot": 15
   },
   {
    "id": "1747178681",
@@ -245,7 +411,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 8
+   "spot": 16
   },
   {
    "id": "1747142027",
@@ -266,7 +432,7 @@
    },
    "phone": "(437) 230-6672",
    "phoneTel": "+14372306672",
-   "spot": 9
+   "spot": 17
   },
   {
    "id": "1747139555",
@@ -287,388 +453,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 10
-  },
-  {
-   "id": "1747135529",
-   "title": "Toronto Airport Pickup & Drop-off — Private Ride, From $45",
-   "description": "Private airport pickup and drop-off in Toronto. ✈️ Toronto Pearson (Terminals 1 & 3) and Billy Bishop (YTZ) Weekdays 8:00 PM – 7:00 AM, weekends anytime Starting at $45 (flat rate by distance — ask ...",
-   "price": "$45",
-   "address": "Toronto, ON M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-airport-pickup-drop-off-private-ride-from-45/1747135529",
-   "posted": "Dec 6, 7:16 AM",
-   "postedIso": "2026-12-06T12:16:27.000Z",
-   "route": "other",
-   "departure": "Weekdays · 8:00 PM, 7:00 AM",
-   "departureParts": {
-    "days": "Weekdays",
-    "times": [
-     "8:00 PM",
-     "7:00 AM"
-    ]
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 11
-  },
-  {
-   "id": "1747107479",
-   "title": "CORPORATE CHRISTMAS PARTY LIMO SERVICE | EXECUTIVE Limo GTA",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Planning your company Christmas party, staff celebration or executive holiday event? Arrive in comfort and style with professional ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/corporate-christmas-party-limo-service-executive-limo-gta/1747107479",
-   "posted": "Dec 5, 1:31 PM",
-   "postedIso": "2026-12-05T18:31:42.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 12
-  },
-  {
-   "id": "1747107386",
-   "title": "NEW YEAR'S EVE LIMO RENTAL 2027 | TORONTO VIP LUXURY LIMO",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Welcome 2027 in style! Make your New Year's Eve celebration unforgettable with private luxury transportation. Avoid the hassle of ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/new-years-eve-limo-rental-2027-toronto-vip-luxury-limo/1747107386",
-   "posted": "Dec 5, 1:29 PM",
-   "postedIso": "2026-12-05T18:29:37.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 13
-  },
-  {
-   "id": "1747107255",
-   "title": "TORONTO CHRISTMAS MARKET LIMO | WINTER FESTIVAL PRIVATE Limo",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Visiting Toronto's Christmas markets, winter festivals or seasonal attractions this December? Make the occasion even better with ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-christmas-market-limo-winter-festival-private-limo/1747107255",
-   "posted": "Dec 5, 1:26 PM",
-   "postedIso": "2026-12-05T18:26:42.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 14
-  },
-  {
-   "id": "1747107007",
-   "title": "TORONTO CONCERT LIMO SERVICE | THEATRE SHOWS & VIP NIGHT limo",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Going to a concert, theatre performance, holiday show or winter entertainment event? Make your night easier with private luxury ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-concert-limo-service-theatre-shows-vip-night-limo/1747107007",
-   "posted": "Dec 5, 1:21 PM",
-   "postedIso": "2026-12-05T18:21:26.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 15
-  },
-  {
-   "id": "1747106915",
-   "title": "WINTER GETAWAY LUXURY Limo | NIAGARA FALLS & BLUE MOUNTAIN",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Planning a winter getaway? Travel beyond the city in comfort with private luxury transportation. Whether you're planning a romantic ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/winter-getaway-luxury-limo-niagara-falls-blue-mountain/1747106915",
-   "posted": "Dec 5, 1:19 PM",
-   "postedIso": "2026-12-05T18:19:27.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 16
-  },
-  {
-   "id": "1747106813",
-   "title": "HOLIDAY DINNER LIMO TORONTO ❤️ | ROMANTIC DATE NIGHT & VIP Limo",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Turn an ordinary evening into a special occasion with luxury private transportation. Whether it's a romantic dinner, anniversary, ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/holiday-dinner-limo-toronto-romantic-date-night-vip-limo/1747106813",
-   "posted": "Dec 5, 1:16 PM",
-   "postedIso": "2026-12-05T18:16:46.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 17
-  },
-  {
-   "id": "1747106710",
-   "title": "CHRISTMAS EVE & CHRISTMAS DAY LIMO SERVICE | GTA & Toronto",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Enjoy the holidays without worrying about transportation. Book a private luxury vehicle for your Christmas Eve or Christmas Day plans. ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/christmas-eve-christmas-day-limo-service-gta-toronto/1747106710",
-   "posted": "Dec 5, 1:14 PM",
-   "postedIso": "2026-12-05T18:14:22.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
    "spot": 18
-  },
-  {
-   "id": "1747105760",
-   "title": "Luxury Limousine & Chauffeur Service in Toronto and GTA",
-   "description": "☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Luxury transportation for your special occasions! Enjoy a comfortable and stylish ride with The Executive ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/luxury-limousine-chauffeur-service-in-toronto-and-gta/1747105760",
-   "posted": "Dec 5, 12:54 PM",
-   "postedIso": "2026-12-05T17:54:14.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 19
-  },
-  {
-   "id": "1747103630",
-   "title": "Stretch limo wedding night out party affordable",
-   "description": "☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Make your wedding day extra special with elegant limousine transportation! Arrive in style and enjoy a ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/stretch-limo-wedding-night-out-party-affordable/1747103630",
-   "posted": "Dec 5, 12:11 PM",
-   "postedIso": "2026-12-05T17:11:36.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 20
-  },
-  {
-   "id": "1747103570",
-   "title": "Affordable black Escalade, black truck night out party",
-   "description": "TORONTO NIGHT OUT LIMO – CONCERT, CASINO & VIP TRANSPORTATION ☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Heading out for an exciting evening? Let ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/affordable-black-escalade-black-truck-night-out-party/1747103570",
-   "posted": "Dec 5, 12:10 PM",
-   "postedIso": "2026-12-05T17:10:18.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 21
-  },
-  {
-   "id": "1747102155",
-   "title": "Limo affordable Sprinter rolls royce stretch limo black truck",
-   "description": "THE EXECUTIVE LIMO – LUXURY TRANSPORTATION ☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Looking for affordable luxury transportation in Toronto and ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/limo-affordable-sprinter-rolls-royce-stretch-limo-black-truck/1747102155",
-   "posted": "Dec 5, 11:51 AM",
-   "postedIso": "2026-12-05T16:51:17.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 22
-  },
-  {
-   "id": "1747102045",
-   "title": "Limo VIP black truck Escalade family day night out",
-   "description": "☎️ 647-991-5466 contact@theexeclimo.com https://theexeclimo.com/ Looking for a stylish black luxury vehicle for your next event or journey? The Executive Limo offers black luxury truck/SUV ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5H",
-   "lat": 43.65,
-   "lng": -79.38,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/limo-vip-black-truck-escalade-family-day-night-out/1747102045",
-   "posted": "Dec 5, 11:49 AM",
-   "postedIso": "2026-12-05T16:49:21.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 23
-  },
-  {
-   "id": "1747101985",
-   "title": "Black Escalade, black truck weddings, Airport & special events",
-   "description": "☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Your wedding is a once-in-a-lifetime celebration. Make every arrival and departure memorable with luxury ...",
-   "price": "See ad",
-   "address": "Downtown Toronto, Toronto, ON, M5V",
-   "lat": 43.63,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/black-escalade-black-truck-weddings-airport-special-events/1747101985",
-   "posted": "Dec 5, 11:48 AM",
-   "postedIso": "2026-12-05T16:48:08.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 24
-  },
-  {
-   "id": "1747101914",
-   "title": "Toronto limo SUV VIP BLACK TRUCK",
-   "description": "THE EXECUTIVE LIMO – ARRIVE WITH CLASS, TRAVEL WITH STYLE! ☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Looking for a premium black SUV or VIP truck ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5H",
-   "lat": 43.65,
-   "lng": -79.38,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-limo-suv-vip-black-truck/1747101914",
-   "posted": "Dec 5, 11:47 AM",
-   "postedIso": "2026-12-05T16:47:02.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 25
-  },
-  {
-   "id": "1747101840",
-   "title": "Limo black truck night out",
-   "description": "☎️ Call or Text: 647-991-5466 Email:contact@theexeclimo.com Website:https://theexeclimo.com/ Make your next night out extra special with a luxury black truck and professional chauffeur from The ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5H",
-   "lat": 43.65,
-   "lng": -79.38,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/limo-black-truck-night-out/1747101840",
-   "posted": "Dec 5, 11:45 AM",
-   "postedIso": "2026-12-05T16:45:37.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 26
-  },
-  {
-   "id": "1747101787",
-   "title": "Rolls royce night out airport special events wedding affordable",
-   "description": "TORONTO AIRPORT LIMOUSINE – PRIVATE CHAUFFEUR & LUXURY TRANSPORTATION ☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Looking for private luxury ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5H",
-   "lat": 43.65,
-   "lng": -79.38,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rolls-royce-night-out-airport-special-events-wedding-affordable/1747101787",
-   "posted": "Dec 5, 11:44 AM",
-   "postedIso": "2026-12-05T16:44:35.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 27
-  },
-  {
-   "id": "1747101696",
-   "title": "Limo VIP sprinter night out special event affordable",
-   "description": "TORONTO CHRISTMAS PARTY LIMOUSINE & NEW YEAR'S EVE RENTALS ☎️ CALL / TEXT: 647-991-5466 EMAIL: contact@theexeclimo.com WEBSITE: https://theexeclimo.com/ Celebrate the holidays in comfort and style ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5H",
-   "lat": 43.65,
-   "lng": -79.38,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/limo-vip-sprinter-night-out-special-event-affordable/1747101696",
-   "posted": "Dec 5, 11:42 AM",
-   "postedIso": "2026-12-05T16:42:44.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(647) 991-5466",
-   "phoneTel": "+16479915466",
-   "spot": 28
   },
   {
    "id": "1744611126",
@@ -689,7 +474,28 @@
    },
    "phone": "(416) 559-4110",
    "phoneTel": "+14165594110",
-   "spot": 29
+   "spot": 19
+  },
+  {
+   "id": "1744472305",
+   "title": "Get 5 Off Your Ride - Toronto to Anywhere",
+   "description": "Find rides at — ConnectRide.ca Get $5 off https://portal.connectride.ca/#/register?ref=USMA36ND Intercity door-to-door ride available . Please text me your pick up and drop off location. 647-764- ...",
+   "price": "See ad",
+   "address": "3401 Dufferin St, North York, ON M6A 2T9",
+   "lat": 43.72511,
+   "lng": -79.45281,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/get-5-off-your-ride-toronto-to-anywhere/1744472305",
+   "posted": "Oct 6, 6:31 PM",
+   "postedIso": "2026-10-06T22:31:03.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 20
   }
  ]
 }
