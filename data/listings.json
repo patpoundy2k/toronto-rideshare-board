@@ -1,69 +1,69 @@
 {
- "generatedAt": "2026-12-10T23:24:03.520407-05:00",
+ "generatedAt": "2026-12-11T23:11:09.018875-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
   "pulled": 42,
-  "kept": 20,
-  "hidden": 22,
+  "kept": 24,
+  "hidden": 18,
   "hiddenTopAd": 3,
-  "hiddenBlockedCity": 17,
+  "hiddenBlockedCity": 13,
   "hiddenExpired": 2,
   "byRoute": {
    "montreal": 7,
-   "ottawa": 3,
-   "other": 10
+   "ottawa": 4,
+   "other": 13
   },
-  "withDeparture": 9,
-  "withPhone": 10
+  "withDeparture": 11,
+  "withPhone": 13
  },
  "weather": [
   {
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": 0.6,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 8.6,
-   "hi": 7.5,
-   "lo": 0.2
+   "temp": 0.0,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 7.7,
+   "hi": 5.6,
+   "lo": -0.1
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": 0.0,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 7.0,
-   "hi": 6.4,
-   "lo": -2.1
+   "temp": 0.1,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 10.3,
+   "hi": 5.4,
+   "lo": -0.8
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": -1.1,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 5.6,
-   "hi": 3.6,
-   "lo": -3.8
+   "temp": -0.0,
+   "code": 1,
+   "label": "Mainly clear",
+   "emoji": "🌤️",
+   "wind": 5.4,
+   "hi": 2.4,
+   "lo": -1.5
   },
   {
    "name": "Montréal",
    "lat": 45.5019,
    "lon": -73.5674,
-   "temp": -1.6,
-   "code": 45,
-   "label": "Fog",
-   "emoji": "🌫️",
-   "wind": 7.9,
-   "hi": 3.5,
-   "lo": -2.3
+   "temp": -0.2,
+   "code": 3,
+   "label": "Overcast",
+   "emoji": "☁️",
+   "wind": 7.4,
+   "hi": 2.3,
+   "lo": -2.9
   }
  ],
  "listings": [
@@ -223,6 +223,29 @@
    "spot": 7
   },
   {
+   "id": "1747349412",
+   "title": "TORONTO TO OTTAWA TODAY: 7:00AM [647-545-6059]",
+   "description": "Hi, I am offering a ride Service: Toronto to Ottawa, leaving at 7:00AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 7:00AM SCARBOROUGH TOWN CENTER:(In front Of ...",
+   "price": "$30",
+   "address": "Toronto, ON M9M",
+   "lat": 43.72,
+   "lng": -79.53,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-ottawa-today:-7:00am-647-545-6059/1747349412",
+   "posted": "Dec 11, 4:53 AM",
+   "postedIso": "2026-12-11T09:53:23.000Z",
+   "route": "ottawa",
+   "departure": "7:00 AM",
+   "departureParts": {
+    "days": null,
+    "times": [
+     "7:00 AM"
+    ]
+   },
+   "phone": "(647) 545-6059",
+   "phoneTel": "+16475456059",
+   "spot": 8
+  },
+  {
    "id": "1747312035",
    "title": "TORONTO TO OTTAWA EVERY DAY: 6:45AM [647-545-6059]",
    "description": "Hello, I am offering a ride Service: Toronto to Ottawa, leaving at 6:45AM PICKUP LOCATIONS IN TORONTO: YORKDALE MALL: (In front of indigo book store) Time: . 6:45AM SCARBOROUGH TOWN CENTER:(In front ...",
@@ -243,7 +266,7 @@
    },
    "phone": "(647) 545-6059",
    "phoneTel": "+16475456059",
-   "spot": 8
+   "spot": 9
   },
   {
    "id": "1747266651",
@@ -264,7 +287,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 9
+   "spot": 10
   },
   {
    "id": "1747240230",
@@ -289,7 +312,70 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 10
+   "spot": 11
+  },
+  {
+   "id": "1747379437",
+   "title": "TripRama Canada | Find a Ride or Offer a Seat",
+   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you’re ...",
+   "price": "See ad",
+   "address": "Toronto, ON M5V 2A5",
+   "lat": 43.65,
+   "lng": -79.39,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747379437",
+   "posted": "Dec 11, 6:52 PM",
+   "postedIso": "2026-12-11T23:52:55.000Z",
+   "route": "other",
+   "departure": "Weekends",
+   "departureParts": {
+    "days": "Weekends",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 12
+  },
+  {
+   "id": "1747355376",
+   "title": "EMPTY VAN MOVING RIDESHARE TO KITCHENER LONDON 647-761-0675",
+   "description": "EMPTY VAN MOVING RIDESHARE TO KITCHENER LONDON 647-761-0675",
+   "price": "$2",
+   "address": "East York, ON M4B 3L2",
+   "lat": 43.71,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/empty-van-moving-rideshare-to-kitchener-london-647-761-0675/1747355376",
+   "posted": "Dec 11, 9:04 AM",
+   "postedIso": "2026-12-11T14:04:43.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(647) 761-0675",
+   "phoneTel": "+16477610675",
+   "spot": 13
+  },
+  {
+   "id": "1747346540",
+   "title": "Scarborough pickups | Pearson drop-offs | Advance reservations",
+   "description": "Instead of figuring out transportation on departure day, get your trip organized ahead of time. 437-264-4576",
+   "price": "See ad",
+   "address": "Scarborough, ON M1M",
+   "lat": 43.72,
+   "lng": -79.24,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/scarborough-pickups-pearson-drop-offs-advance-reservations/1747346540",
+   "posted": "Dec 11, 2:01 AM",
+   "postedIso": "2026-12-11T07:01:39.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(437) 264-4576",
+   "phoneTel": "+14372644576",
+   "spot": 14
   },
   {
    "id": "1747341201",
@@ -310,7 +396,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 11
+   "spot": 15
   },
   {
    "id": "1747340965",
@@ -331,7 +417,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 12
+   "spot": 16
   },
   {
    "id": "1747303545",
@@ -352,7 +438,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 13
+   "spot": 17
   },
   {
    "id": "1747295317",
@@ -373,7 +459,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 14
+   "spot": 18
   },
   {
    "id": "1747281834",
@@ -394,7 +480,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 15
+   "spot": 19
   },
   {
    "id": "1747267208",
@@ -415,7 +501,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 16
+   "spot": 20
   },
   {
    "id": "1747266607",
@@ -436,7 +522,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 17
+   "spot": 21
   },
   {
    "id": "1747259118",
@@ -457,7 +543,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 18
+   "spot": 22
   },
   {
    "id": "1747221958",
@@ -478,7 +564,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 19
+   "spot": 23
   },
   {
    "id": "1744472305",
@@ -499,7 +585,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 20
+   "spot": 24
   }
  ]
 }
