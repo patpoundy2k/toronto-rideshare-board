@@ -1,72 +1,116 @@
 {
- "generatedAt": "2026-12-16T00:01:33.487536-05:00",
+ "generatedAt": "2026-12-16T15:17:16.822343-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
-  "pulled": 43,
-  "kept": 27,
-  "hidden": 16,
-  "hiddenTopAd": 4,
-  "hiddenBlockedCity": 11,
+  "pulled": 42,
+  "kept": 29,
+  "hidden": 13,
+  "hiddenTopAd": 3,
+  "hiddenBlockedCity": 9,
   "hiddenExpired": 1,
   "byRoute": {
-   "montreal": 0,
+   "montreal": 2,
    "ottawa": 4,
    "other": 23
   },
-  "withDeparture": 6,
-  "withPhone": 15
+  "withDeparture": 7,
+  "withPhone": 17
  },
  "weather": [
   {
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": -0.1,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 8.9,
-   "hi": 1.4,
-   "lo": -0.1
+   "temp": 1.3,
+   "code": 2,
+   "label": "Partly cloudy",
+   "emoji": "⛅",
+   "wind": 16.6,
+   "hi": 2.4,
+   "lo": -0.5
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": 1.3,
+   "temp": -1.2,
    "code": 3,
    "label": "Overcast",
    "emoji": "☁️",
-   "wind": 11.6,
-   "hi": 1.3,
-   "lo": -2.2
+   "wind": 20.5,
+   "hi": 1.4,
+   "lo": -2.4
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": 0.8,
+   "temp": -1.4,
    "code": 3,
    "label": "Overcast",
    "emoji": "☁️",
-   "wind": 7.6,
-   "hi": 0.8,
-   "lo": -5.3
+   "wind": 21.9,
+   "hi": 0.2,
+   "lo": -6.5
   },
   {
    "name": "Montréal",
    "lat": 45.5019,
    "lon": -73.5674,
-   "temp": 3.3,
+   "temp": 1.3,
    "code": 3,
    "label": "Overcast",
    "emoji": "☁️",
-   "wind": 9.5,
-   "hi": 3.3,
-   "lo": -2.2
+   "wind": 14.3,
+   "hi": 3.5,
+   "lo": -1.9
   }
  ],
  "listings": [
+  {
+   "id": "1747566553",
+   "title": "“RIDE TORONTO TO MONTREAL, FRI DEC 18, 7.30am”0nly 50$!",
+   "description": "HI GUYS! Only 50$ TORONTO TO MONTREAL FRIDAY DEC 18 at 7.30am SHARP CONTACT FRANK : 514 290 8030 or 647 885 5088 EXCELLENT MINIVAN TOYOTA SIENNA, NEVER CROWDED!! Pickup place: Parking lot of Loblaws ...",
+   "price": "$50",
+   "address": "York, ON M6E 2V2",
+   "lat": 43.68,
+   "lng": -79.44,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ride-toronto-to-montreal-fri-dec-18-7-30am-0nly-50/1747566553",
+   "posted": "Dec 16, 11:12 AM",
+   "postedIso": "2026-12-16T16:12:06.000Z",
+   "route": "montreal",
+   "departure": "Fri · 7:30 AM",
+   "departureParts": {
+    "days": "Fri",
+    "times": [
+     "7:30 AM"
+    ]
+   },
+   "phone": "(514) 290-8030",
+   "phoneTel": "+15142908030",
+   "spot": 1
+  },
+  {
+   "id": "1747558651",
+   "title": "Toronto to MTL",
+   "description": "Leaving today late morning from Downtown Toronto to MTL $60 contact 647-393-7222",
+   "price": "$60",
+   "address": "Toronto, ON M5V 4A2",
+   "lat": 43.64,
+   "lng": -79.4,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-mtl/1747558651",
+   "posted": "Dec 16, 6:44 AM",
+   "postedIso": "2026-12-16T11:44:10.000Z",
+   "route": "montreal",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(647) 393-7222",
+   "phoneTel": "+16473937222",
+   "spot": 2
+  },
   {
    "id": "1747503849",
    "title": "TORONTO TO OTTAWA EVERY DAY: 6:45AM [647-545-6059]",
@@ -88,7 +132,7 @@
    },
    "phone": "(647) 545-6059",
    "phoneTel": "+16475456059",
-   "spot": 1
+   "spot": 3
   },
   {
    "id": "1747453056",
@@ -112,7 +156,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 2
+   "spot": 4
   },
   {
    "id": "1747450838",
@@ -133,7 +177,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 3
+   "spot": 5
   },
   {
    "id": "1747445639",
@@ -156,7 +200,70 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 4
+   "spot": 6
+  },
+  {
+   "id": "1747563136",
+   "title": "Niagara Falls and Other Trips in Ontario and Quebec.",
+   "description": "Travel in Comfort with a Private Driver — Just for you! No Ride Sharing - No Waiting - No Hassle. ✔️ Brand new 5-seater SUV (spotless, smoke & pet free) ✔️ 20+ years of safe driving experience ✔️ ...",
+   "price": "See ad",
+   "address": "Scarborough, ON M1P 4P5",
+   "lat": 43.78,
+   "lng": -79.26,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/niagara-falls-and-other-trips-in-ontario-and-quebec/1747563136",
+   "posted": "Dec 16, 9:43 AM",
+   "postedIso": "2026-12-16T14:43:22.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 7
+  },
+  {
+   "id": "1747560598",
+   "title": "You need a lift moving errands delivery in the GTA and Ontario",
+   "description": "You need a lift moving errands delivery in the GTA and Ontario 647-761-0675",
+   "price": "$2",
+   "address": "East York, ON M4B 3L2",
+   "lat": 43.71,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/you-need-a-lift-moving-errands-delivery-in-the-gta-and-ontario/1747560598",
+   "posted": "Dec 16, 8:26 AM",
+   "postedIso": "2026-12-16T13:26:42.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(647) 761-0675",
+   "phoneTel": "+16477610675",
+   "spot": 8
+  },
+  {
+   "id": "1747552220",
+   "title": "Don't leave your airport transportation until the last minute.",
+   "description": "Private airport transfers available for International departures Domestic flights Family holidays Corporate travel Personal journeys 437-264-4576",
+   "price": "See ad",
+   "address": "Scarborough, ON M1N",
+   "lat": 43.69,
+   "lng": -79.26,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/dont-leave-your-airport-transportation-until-the-last-minute/1747552220",
+   "posted": "Dec 16, 12:38 AM",
+   "postedIso": "2026-12-16T05:38:35.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(437) 264-4576",
+   "phoneTel": "+14372644576",
+   "spot": 9
   },
   {
    "id": "1747550270",
@@ -177,7 +284,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 5
+   "spot": 10
   },
   {
    "id": "1747546042",
@@ -198,7 +305,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 6
+   "spot": 11
   },
   {
    "id": "1747545971",
@@ -219,7 +326,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 7
+   "spot": 12
   },
   {
    "id": "1747542858",
@@ -240,7 +347,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 8
+   "spot": 13
   },
   {
    "id": "1747538560",
@@ -261,7 +368,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 9
+   "spot": 14
   },
   {
    "id": "1747532324",
@@ -282,7 +389,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 10
+   "spot": 15
   },
   {
    "id": "1747531135",
@@ -305,28 +412,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 11
-  },
-  {
-   "id": "1747521426",
-   "title": "Niagara Falls and Other Trips in Ontario and Quebec.",
-   "description": "Travel in Comfort with a Private Driver — Just for you! No Ride Sharing - No Waiting - No Hassle. ✔️ Brand new 5-seater SUV (spotless, smoke & pet free) ✔️ 20+ years of safe driving experience ✔️ ...",
-   "price": "See ad",
-   "address": "Scarborough, ON M1P 4P5",
-   "lat": 43.78,
-   "lng": -79.26,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/niagara-falls-and-other-trips-in-ontario-and-quebec/1747521426",
-   "posted": "Dec 15, 10:02 AM",
-   "postedIso": "2026-12-15T15:02:33.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 12
+   "spot": 16
   },
   {
    "id": "1747512797",
@@ -347,7 +433,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 13
+   "spot": 17
   },
   {
    "id": "1747512772",
@@ -368,7 +454,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 14
+   "spot": 18
   },
   {
    "id": "1747512658",
@@ -389,7 +475,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 15
+   "spot": 19
   },
   {
    "id": "1747512620",
@@ -410,7 +496,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 16
+   "spot": 20
   },
   {
    "id": "1747491469",
@@ -431,7 +517,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 17
+   "spot": 21
   },
   {
    "id": "1747468048",
@@ -452,7 +538,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 18
+   "spot": 22
   },
   {
    "id": "1747459051",
@@ -476,7 +562,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 19
+   "spot": 23
   },
   {
    "id": "1739304628",
@@ -497,7 +583,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 20
+   "spot": 24
   },
   {
    "id": "1739258565",
@@ -518,49 +604,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 21
-  },
-  {
-   "id": "1738811720",
-   "title": "Scarborough to Toronto Pearson International Airport",
-   "description": "If you are looking for a ride from Scarborough to Toronto Pearson International Airport. Call/Text/WhatsApp 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1C",
-   "lat": 43.78,
-   "lng": -79.16,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/scarborough-to-toronto-pearson-international-airport/1738811720",
-   "posted": "Jun 7, 5:28 AM",
-   "postedIso": "2026-06-07T09:28:35.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 22
-  },
-  {
-   "id": "1738753299",
-   "title": "Cheapest Airport Fare | Flat Airport Fare | Worth More Than Cost",
-   "description": "Cheapest Airport Fare | Flat Airport Fare | Worth More Than Cost Cheapest Airport Fare Flat Airport Fare Worth More Than Cost Contact: 437 264 4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1B",
-   "lat": 43.81,
-   "lng": -79.19,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/cheapest-airport-fare-flat-airport-fare-worth-more-than-cost/1738753299",
-   "posted": "Jun 6, 3:02 AM",
-   "postedIso": "2026-06-06T07:02:47.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 23
+   "spot": 25
   },
   {
    "id": "1738481226",
@@ -581,7 +625,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 24
+   "spot": 26
   },
   {
    "id": "1738475390",
@@ -602,7 +646,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 25
+   "spot": 27
   },
   {
    "id": "1738429829",
@@ -623,7 +667,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 26
+   "spot": 28
   },
   {
    "id": "1734531007",
@@ -644,7 +688,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 27
+   "spot": 29
   }
  ]
 }
