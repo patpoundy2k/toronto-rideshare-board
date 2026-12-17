@@ -1,19 +1,19 @@
 {
- "generatedAt": "2026-12-16T15:17:16.822343-05:00",
+ "generatedAt": "2026-12-17T12:13:11.799530-05:00",
  "source": "https://www.kijiji.ca/b-rideshare-carpool/city-of-toronto/c5l1700273",
  "counts": {
   "pulled": 42,
-  "kept": 29,
-  "hidden": 13,
+  "kept": 27,
+  "hidden": 15,
   "hiddenTopAd": 3,
-  "hiddenBlockedCity": 9,
+  "hiddenBlockedCity": 11,
   "hiddenExpired": 1,
   "byRoute": {
    "montreal": 2,
-   "ottawa": 4,
+   "ottawa": 2,
    "other": 23
   },
-  "withDeparture": 7,
+  "withDeparture": 6,
   "withPhone": 17
  },
  "weather": [
@@ -21,52 +21,75 @@
    "name": "Toronto",
    "lat": 43.6532,
    "lon": -79.3832,
-   "temp": 1.3,
-   "code": 2,
-   "label": "Partly cloudy",
-   "emoji": "⛅",
-   "wind": 16.6,
-   "hi": 2.4,
-   "lo": -0.5
+   "temp": 2.4,
+   "code": 3,
+   "label": "Overcast",
+   "emoji": "☁️",
+   "wind": 19.6,
+   "hi": 3.1,
+   "lo": -1.6
   },
   {
    "name": "Kingston",
    "lat": 44.2312,
    "lon": -76.486,
-   "temp": -1.2,
+   "temp": 0.1,
    "code": 3,
    "label": "Overcast",
    "emoji": "☁️",
-   "wind": 20.5,
-   "hi": 1.4,
-   "lo": -2.4
+   "wind": 11.1,
+   "hi": 1.9,
+   "lo": -6.6
   },
   {
    "name": "Ottawa",
    "lat": 45.4215,
    "lon": -75.6972,
-   "temp": -1.4,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 21.9,
-   "hi": 0.2,
-   "lo": -6.5
+   "temp": -2.5,
+   "code": 1,
+   "label": "Mainly clear",
+   "emoji": "🌤️",
+   "wind": 5.6,
+   "hi": -1.2,
+   "lo": -6.7
   },
   {
    "name": "Montréal",
    "lat": 45.5019,
    "lon": -73.5674,
-   "temp": 1.3,
-   "code": 3,
-   "label": "Overcast",
-   "emoji": "☁️",
-   "wind": 14.3,
-   "hi": 3.5,
-   "lo": -1.9
+   "temp": -2.8,
+   "code": 0,
+   "label": "Clear sky",
+   "emoji": "☀️",
+   "wind": 5.0,
+   "hi": -1.0,
+   "lo": -7.1
   }
  ],
  "listings": [
+  {
+   "id": "1747598011",
+   "title": "“TOMORROW FRI 18, 7.30am, TORONTO TO MONTREAL “",
+   "description": "HI GUYS! Only 50$ TORONTO TO MONTREAL FRIDAY DEC 18 at 7.30am SHARP CONTACT FRANK : 514 290 8030 or 647 885 5088 EXCELLENT MINIVAN TOYOTA SIENNA, NEVER CROWDED!! Pickup place: Parking lot of Loblaws ...",
+   "price": "$50",
+   "address": "York, ON M6E 2V2",
+   "lat": 43.68,
+   "lng": -79.44,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/tomorrow-fri-18-7-30am-toronto-to-montreal/1747598011",
+   "posted": "Dec 17, 5:59 AM",
+   "postedIso": "2026-12-17T10:59:02.000Z",
+   "route": "montreal",
+   "departure": "Fri · 7:30 AM",
+   "departureParts": {
+    "days": "Fri",
+    "times": [
+     "7:30 AM"
+    ]
+   },
+   "phone": "(514) 290-8030",
+   "phoneTel": "+15142908030",
+   "spot": 1
+  },
   {
    "id": "1747566553",
    "title": "“RIDE TORONTO TO MONTREAL, FRI DEC 18, 7.30am”0nly 50$!",
@@ -88,28 +111,28 @@
    },
    "phone": "(514) 290-8030",
    "phoneTel": "+15142908030",
-   "spot": 1
+   "spot": 2
   },
   {
-   "id": "1747558651",
-   "title": "Toronto to MTL",
-   "description": "Leaving today late morning from Downtown Toronto to MTL $60 contact 647-393-7222",
-   "price": "$60",
-   "address": "Toronto, ON M5V 4A2",
-   "lat": 43.64,
-   "lng": -79.4,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-mtl/1747558651",
-   "posted": "Dec 16, 6:44 AM",
-   "postedIso": "2026-12-16T11:44:10.000Z",
-   "route": "montreal",
+   "id": "1747602171",
+   "title": "EMPTY VAN TORONTO TO OTTAWA AND BACK 647-761-0675",
+   "description": "EMPTY VAN TORONTO TO OTTAWA AND BACK 647-761-0675",
+   "price": "$2",
+   "address": "East York, ON M4B 3L2",
+   "lat": 43.71,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/empty-van-toronto-to-ottawa-and-back-647-761-0675/1747602171",
+   "posted": "Dec 17, 9:10 AM",
+   "postedIso": "2026-12-17T14:10:58.000Z",
+   "route": "ottawa",
    "departure": null,
    "departureParts": {
     "days": null,
     "times": []
    },
-   "phone": "(647) 393-7222",
-   "phoneTel": "+16473937222",
-   "spot": 2
+   "phone": "(647) 761-0675",
+   "phoneTel": "+16477610675",
+   "spot": 3
   },
   {
    "id": "1747503849",
@@ -132,44 +155,20 @@
    },
    "phone": "(647) 545-6059",
    "phoneTel": "+16475456059",
-   "spot": 3
-  },
-  {
-   "id": "1747453056",
-   "title": "Toronto to Ottawa daily ride at 6:30am!!!!!",
-   "description": "Hi, We are offering dailyg ride service from Toronto 7am!!!!! •Special pickup & Drop off available price depends on pick up and drop off location and time. **DAILY RIDES** ONLY CALL OR TEXT ME ...",
-   "price": "See ad",
-   "address": "North York, ON M2J",
-   "lat": 43.78,
-   "lng": -79.35,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-to-ottawa-daily-ride-at-6:30am/1747453056",
-   "posted": "Dec 13, 2:17 PM",
-   "postedIso": "2026-12-13T19:17:19.000Z",
-   "route": "ottawa",
-   "departure": "Daily · 6:30 AM, 7 AM",
-   "departureParts": {
-    "days": "Daily",
-    "times": [
-     "6:30 AM",
-     "7 AM"
-    ]
-   },
-   "phone": null,
-   "phoneTel": null,
    "spot": 4
   },
   {
-   "id": "1747450838",
-   "title": "EMPTY VAN TORONTO TO OTTAWA AND BACK 647-761-0675",
-   "description": "EMPTY VAN TORONTO TO OTTAWA AND BACK 647-761-0675",
+   "id": "1747607347",
+   "title": "RIDESHARE AIRPORT PICK UP MOVING ERRANDS 647-761-0675",
+   "description": "RIDESHARE AIRPORT PICK UP MOVING ERRANDS 647-761-0675",
    "price": "$2",
    "address": "East York, ON M4B 3L2",
    "lat": 43.71,
    "lng": -79.3,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/empty-van-toronto-to-ottawa-and-back-647-761-0675/1747450838",
-   "posted": "Dec 13, 1:30 PM",
-   "postedIso": "2026-12-13T18:30:48.000Z",
-   "route": "ottawa",
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rideshare-airport-pick-up-moving-errands-647-761-0675/1747607347",
+   "posted": "Dec 17, 11:32 AM",
+   "postedIso": "2026-12-17T16:32:36.000Z",
+   "route": "other",
    "departure": null,
    "departureParts": {
     "days": null,
@@ -180,27 +179,109 @@
    "spot": 5
   },
   {
-   "id": "1747445639",
-   "title": "Ride share Toronto to Ottawa",
-   "description": "Anyone looking for a safe driving from Toronto to Ottawa Dec 19 at 6am pick up location Yorkdale mall infront of cineplex,contact us.",
-   "price": "$50",
-   "address": "North York, ON M3N 1J1",
-   "lat": 43.75,
-   "lng": -79.51,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ride-share-toronto-to-ottawa/1747445639",
-   "posted": "Dec 13, 11:48 AM",
-   "postedIso": "2026-12-13T16:48:55.000Z",
-   "route": "ottawa",
-   "departure": "6 AM",
+   "id": "1747601466",
+   "title": "Toronto- Hamilton- London. Rideshare. private. delivery. anytime",
+   "description": "We up and down daily with flexible timings",
+   "price": "$40",
+   "address": "North York, ON M3J 1P3",
+   "lat": 43.77,
+   "lng": -79.49,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/toronto-hamilton-london-rideshare-private-delivery-anytime/1747601466",
+   "posted": "Dec 17, 8:56 AM",
+   "postedIso": "2026-12-17T13:56:28.000Z",
+   "route": "other",
+   "departure": "Daily",
    "departureParts": {
-    "days": null,
-    "times": [
-     "6 AM"
-    ]
+    "days": "Daily",
+    "times": []
    },
    "phone": null,
    "phoneTel": null,
    "spot": 6
+  },
+  {
+   "id": "1747590827",
+   "title": "TripRama Canada | Find a Ride or Offer a Seat",
+   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you’re ...",
+   "price": "See ad",
+   "address": "Toronto, ON M5V 2A5",
+   "lat": 43.65,
+   "lng": -79.39,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747590827",
+   "posted": "Dec 16, 10:29 PM",
+   "postedIso": "2026-12-17T03:29:23.000Z",
+   "route": "other",
+   "departure": "Weekends",
+   "departureParts": {
+    "days": "Weekends",
+    "times": []
+   },
+   "phone": null,
+   "phoneTel": null,
+   "spot": 7
+  },
+  {
+   "id": "1747587566",
+   "title": "Private YYZ transportation available throughout the GTA.",
+   "description": "Your next stop deserves the same comfort as your flight. Pre-arranged pickups across the Greater Toronto Area. Send us a message! 437-264-4576",
+   "price": "See ad",
+   "address": "Scarborough, ON M1S",
+   "lat": 43.79,
+   "lng": -79.26,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/private-yyz-transportation-available-throughout-the-gta/1747587566",
+   "posted": "Dec 16, 8:22 PM",
+   "postedIso": "2026-12-17T01:22:06.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(437) 264-4576",
+   "phoneTel": "+14372644576",
+   "spot": 8
+  },
+  {
+   "id": "1747587564",
+   "title": "Flight is Landing, Let us take care of your ride",
+   "description": "SUITCASES READY? LET'S ROLL! Whether departing or returning, arrange your personal transportation in advance. Call or text for reservations. 437-264-4576",
+   "price": "See ad",
+   "address": "North York, ON M1R",
+   "lat": 43.75,
+   "lng": -79.3,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/flight-is-landing-let-us-take-care-of-your-ride/1747587564",
+   "posted": "Dec 16, 8:21 PM",
+   "postedIso": "2026-12-17T01:21:59.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(437) 264-4576",
+   "phoneTel": "+14372644576",
+   "spot": 9
+  },
+  {
+   "id": "1747587562",
+   "title": "️ Pearson Ride Easy Commute!",
+   "description": "From your driveway straight to the departure terminal. Personal bookings at upfront prices. Send your route for a quick estimate. 437-264-4576",
+   "price": "See ad",
+   "address": "Scarborough, ON M1P",
+   "lat": 43.76,
+   "lng": -79.27,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/pearson-ride-easy-commute/1747587562",
+   "posted": "Dec 16, 8:21 PM",
+   "postedIso": "2026-12-17T01:21:56.000Z",
+   "route": "other",
+   "departure": null,
+   "departureParts": {
+    "days": null,
+    "times": []
+   },
+   "phone": "(437) 264-4576",
+   "phoneTel": "+14372644576",
+   "spot": 10
   },
   {
    "id": "1747563136",
@@ -221,7 +302,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 7
+   "spot": 11
   },
   {
    "id": "1747560598",
@@ -242,7 +323,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 8
+   "spot": 12
   },
   {
    "id": "1747552220",
@@ -263,28 +344,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 9
-  },
-  {
-   "id": "1747550270",
-   "title": "TripRama Canada | Find a Ride or Offer a Seat",
-   "description": "Planning a weekend away, heading back to campus, or visiting family? TripRama is a Canadian rideshare platform that helps you find drivers already heading to your destination. Enter where you’re ...",
-   "price": "See ad",
-   "address": "Toronto, ON M5V 2A5",
-   "lat": 43.65,
-   "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/triprama-canada-find-a-ride-or-offer-a-seat/1747550270",
-   "posted": "Dec 15, 10:50 PM",
-   "postedIso": "2026-12-16T03:50:26.000Z",
-   "route": "other",
-   "departure": "Weekends",
-   "departureParts": {
-    "days": "Weekends",
-    "times": []
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 10
+   "spot": 13
   },
   {
    "id": "1747546042",
@@ -305,7 +365,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 11
+   "spot": 14
   },
   {
    "id": "1747545971",
@@ -326,7 +386,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 12
+   "spot": 15
   },
   {
    "id": "1747542858",
@@ -347,7 +407,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 13
+   "spot": 16
   },
   {
    "id": "1747538560",
@@ -368,7 +428,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 14
+   "spot": 17
   },
   {
    "id": "1747532324",
@@ -389,7 +449,7 @@
    },
    "phone": "(647) 761-0675",
    "phoneTel": "+16477610675",
-   "spot": 15
+   "spot": 18
   },
   {
    "id": "1747531135",
@@ -412,7 +472,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 16
+   "spot": 19
   },
   {
    "id": "1747512797",
@@ -433,7 +493,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 17
+   "spot": 20
   },
   {
    "id": "1747512772",
@@ -454,7 +514,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 18
+   "spot": 21
   },
   {
    "id": "1747512658",
@@ -475,7 +535,7 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 19
+   "spot": 22
   },
   {
    "id": "1747512620",
@@ -496,17 +556,17 @@
    },
    "phone": "(416) 938-8454",
    "phoneTel": "+14169388454",
-   "spot": 20
+   "spot": 23
   },
   {
    "id": "1747491469",
-   "title": "Ontario to Alberta Rideshare Carpool",
+   "title": "Ontario to Calgary Alberta Rideshare Carpool",
    "description": "• Route: Staying strictly on Canadian highways (Trans-Canada route through Northern Ontario, Manitoba, Saskatchewan, and Alberta). Happy to drop off anywhere directly along the route (e.g., Sault ...",
    "price": "See ad",
    "address": "University Ave, Toronto, M5G 1S5",
    "lat": 43.65,
    "lng": -79.39,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ontario-to-alberta-rideshare-carpool/1747491469",
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ontario-to-calgary-alberta-rideshare-carpool/1747491469",
    "posted": "Dec 14, 1:26 PM",
    "postedIso": "2026-12-14T18:26:47.000Z",
    "route": "other",
@@ -517,19 +577,19 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 21
+   "spot": 24
   },
   {
-   "id": "1747468048",
-   "title": "Rideshare Toronto to Orlando Florida Dec 20",
-   "description": "Leaving on December 20th to Florida. Rideshare is available for this route. Please, contact for details.",
-   "price": "See ad",
-   "address": "Guildwood Pkwy, Toronto, M1E 1P1",
-   "lat": 43.75,
-   "lng": -79.2,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/rideshare-toronto-to-orlando-florida-dec-20/1747468048",
-   "posted": "Dec 13, 8:34 PM",
-   "postedIso": "2026-12-14T01:34:49.000Z",
+   "id": "1739354526",
+   "title": "Cheaper Private Ride Available Anytime",
+   "description": "Cheaper Private Ride Available Anytime (Guaranteed Lowest Price) Text: 437-264-457 Thank you!",
+   "price": "$45",
+   "address": "North York, ON M3C",
+   "lat": 43.73,
+   "lng": -79.34,
+   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/cheaper-private-ride-available-anytime/1739354526",
+   "posted": "Jun 18, 3:55 AM",
+   "postedIso": "2026-06-18T07:55:55.000Z",
    "route": "other",
    "departure": null,
    "departureParts": {
@@ -538,31 +598,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 22
-  },
-  {
-   "id": "1747459051",
-   "title": "Ride Share Peterborough to Toronto at 10am",
-   "description": "I am offering a ride-share seat from Peterborough to Toronto, departing at 10:00 AM. This is a travel opportunity for someone looking to commute efficiently between these two cities. Leaving Don ...",
-   "price": "$30",
-   "address": "Sheppard Ave E, Toronto, M1B 1G3",
-   "lat": 43.8,
-   "lng": -79.15,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ride-share-peterborough-to-toronto-at-10am/1747459051",
-   "posted": "Dec 13, 4:23 PM",
-   "postedIso": "2026-12-13T21:23:49.000Z",
-   "route": "other",
-   "departure": "10 AM, 10:00 AM",
-   "departureParts": {
-    "days": null,
-    "times": [
-     "10 AM",
-     "10:00 AM"
-    ]
-   },
-   "phone": null,
-   "phoneTel": null,
-   "spot": 23
+   "spot": 25
   },
   {
    "id": "1739304628",
@@ -583,91 +619,7 @@
    },
    "phone": "(437) 264-4576",
    "phoneTel": "+14372644576",
-   "spot": 24
-  },
-  {
-   "id": "1739258565",
-   "title": "From GTA To Anywhere",
-   "description": "From GTA To Anywhere Text / WhatsApp: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "North York, ON M4A 2V6",
-   "lat": 43.74,
-   "lng": -79.31,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/from-gta-to-anywhere/1739258565",
-   "posted": "Jun 16, 4:52 AM",
-   "postedIso": "2026-06-16T08:52:11.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 25
-  },
-  {
-   "id": "1738481226",
-   "title": "Ride for Lester B. Pearson International Airport Available",
-   "description": "Ride for Lester B. Pearson International Airport Available If you are looking for a ride to Lester B. Pearson International Airport. Feel free to contact. 437-264-4576 Thank you! ( Photo credit ...",
-   "price": "See ad",
-   "address": "Markham, ON L3S",
-   "lat": 43.85,
-   "lng": -79.26,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/ride-for-lester-b-pearson-international-airport-available/1738481226",
-   "posted": "May 31, 3:34 PM",
-   "postedIso": "2026-05-31T19:34:57.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
    "spot": 26
-  },
-  {
-   "id": "1738475390",
-   "title": "Experience fast, reliable & affordable ride",
-   "description": "Experience fast, reliable & affordable rides available across GTA Contact: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1X",
-   "lat": 43.84,
-   "lng": -79.21,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/experience-fast-reliable-affordable-ride/1738475390",
-   "posted": "May 31, 1:51 PM",
-   "postedIso": "2026-05-31T17:51:06.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 27
-  },
-  {
-   "id": "1738429829",
-   "title": "Driver available day and night",
-   "description": "Driver available day and night for affordable rides. Call/Text/Whatsapp: 437-264-4576 Thank you!",
-   "price": "See ad",
-   "address": "Scarborough, ON M1W",
-   "lat": 43.8,
-   "lng": -79.32,
-   "url": "https://www.kijiji.ca/v-rideshare-carpool/city-of-toronto/driver-available-day-and-night/1738429829",
-   "posted": "May 30, 3:13 PM",
-   "postedIso": "2026-05-30T19:13:20.000Z",
-   "route": "other",
-   "departure": null,
-   "departureParts": {
-    "days": null,
-    "times": []
-   },
-   "phone": "(437) 264-4576",
-   "phoneTel": "+14372644576",
-   "spot": 28
   },
   {
    "id": "1734531007",
@@ -688,7 +640,7 @@
    },
    "phone": null,
    "phoneTel": null,
-   "spot": 29
+   "spot": 27
   }
  ]
 }
